@@ -82,7 +82,7 @@ POST /api/bot
 
 ## Authors
 
-- **(Rahul Yadav)** — [@rahulyadavhub](https://github.com/rahulyadavhub)
+- **(Rahul Yadav)** — [@rahulyadavhub](https://github.com/rahulyadavhub).
 - **Bhumi Sharma** — [@bhumisharma-fin](https://github.com/bhumisharma-fin) (co-author)
 
 ---
