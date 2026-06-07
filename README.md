@@ -88,4 +88,4 @@ POST /api/bot
 ---
 
 ## License
-MIT — demo project for kirana store CRM.
+MIT — demo project for kirana store CRM
